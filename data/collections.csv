@@ -1,0 +1,9 @@
+
+collection_id,agent_name,amount,status
+C101,Ravi,5000,Completed
+C102,Anu,3000,Completed
+C103,Ravi,2000,Pending
+C104,Priya,4500,Completed
+C105,Anu,1500,Completed
+C106,Priya,2500,Pending
+C107,Ravi,3500,Completed
